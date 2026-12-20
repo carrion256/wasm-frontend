@@ -3,7 +3,7 @@
   "name": "seed-quickstart-webpack",
   "version": "0.7.5",
   "repository": "https://github.com/MartinKavik/seed-quickstart-webpack",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "yarn generate:css_classes && webpack-dev-server --config webpack.config.js -d",
     "start:release": "yarn generate:css_classes && webpack-dev-server --config webpack.config.js --mode=production",

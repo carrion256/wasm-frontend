@@ -5,7 +5,7 @@ repository = "https://github.com/MartinKavik/kavik.cz"
 authors = ["AwesomeIbex <awesomeibex@gmail.com>"]
 description = "Personal website"
 categories = ["wasm", "rust", "tailwindcss", "seed", "personal", "website"]
-license = "MIT"
+license-file = "LICENSE"
 readme = "./README.md"
 edition = "2018"
 
